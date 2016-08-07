@@ -8,3 +8,4 @@ Want to help with development? Here are the next major milestones:
 - Create android friendly version for game
 - Create multiplayer modes (LAN, Steam, Android) that adapt depending on client
 - Remodel everything, need less triangles (MUCH less).
+- Moving some of the heavy routines from blueprints to c++
