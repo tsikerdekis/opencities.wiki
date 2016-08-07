@@ -1,4 +1,4 @@
-Welcome to the opencities wiki!
+Welcome to the OpenCities wiki!
 
 Want to help with development? Here are the next major milestones:
 
