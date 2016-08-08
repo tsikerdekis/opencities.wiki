@@ -3,6 +3,7 @@ Welcome to the OpenCities wiki!
 ## Want to help with development? The goal is to get the game in a playable state (~5-10 hours worth of gameplay for starters). Here are the next major milestones:
 
 - Add more builds for cities
+- Reduce blueprint complexity for user actions that need to verify using DeviceID (see comment below on how player communicates with server)
 - Create a messaging alert system
 - Create a chat
 - Create android friendly version for game
